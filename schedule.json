@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": "2026-12-13T21:37:36.613Z",
+  "updated": "2026-12-14T18:54:41.590Z",
   "earlyAccessDays": 7,
   "launch": "2027-02-04",
   "books": [
@@ -101,7 +101,7 @@
       "pack": null
     },
     {
-      "id": "fantasy_book1",
+      "id": "fantasy_v2_book1",
       "free": true,
       "bundled": true,
       "chapters": {
@@ -117,7 +117,7 @@
       "pack": null
     },
     {
-      "id": "fantasy_book2",
+      "id": "fantasy_v2_book2",
       "free": false,
       "bundled": false,
       "chapters": {
@@ -133,7 +133,7 @@
       "pack": null
     },
     {
-      "id": "fantasy_book3",
+      "id": "fantasy_v2_book3",
       "free": false,
       "bundled": false,
       "chapters": {
@@ -145,54 +145,6 @@
         "6": "2027-06-08",
         "7": "2027-06-15",
         "8": "2027-06-22"
-      },
-      "pack": null
-    },
-    {
-      "id": "fantasy_book4",
-      "free": false,
-      "bundled": false,
-      "chapters": {
-        "1": "2027-09-04",
-        "2": "2027-09-11",
-        "3": "2027-09-18",
-        "4": "2027-09-25",
-        "5": "2027-10-02",
-        "6": "2027-10-09",
-        "7": "2027-10-16",
-        "8": "2027-10-23"
-      },
-      "pack": null
-    },
-    {
-      "id": "fantasy_book5",
-      "free": false,
-      "bundled": false,
-      "chapters": {
-        "1": "2027-11-04",
-        "2": "2027-11-11",
-        "3": "2027-11-18",
-        "4": "2027-11-25",
-        "5": "2027-12-02",
-        "6": "2027-12-09",
-        "7": "2027-12-16",
-        "8": "2027-12-23"
-      },
-      "pack": null
-    },
-    {
-      "id": "fantasy_book6",
-      "free": false,
-      "bundled": false,
-      "chapters": {
-        "1": "2028-01-04",
-        "2": "2028-01-11",
-        "3": "2028-01-18",
-        "4": "2028-01-25",
-        "5": "2028-02-01",
-        "6": "2028-02-08",
-        "7": "2028-02-15",
-        "8": "2028-02-22"
       },
       "pack": null
     },
@@ -400,15 +352,6 @@
       "pack": null
     },
     {
-      "id": "fantasy_side02",
-      "genre": "fantasy",
-      "month": 2,
-      "special": null,
-      "pass": "2027-04-04",
-      "free": "2027-05-04",
-      "pack": null
-    },
-    {
       "id": "scifi_side03",
       "genre": "scifi",
       "month": 3,
@@ -427,30 +370,12 @@
       "pack": null
     },
     {
-      "id": "fantasy_side05",
-      "genre": "fantasy",
-      "month": 5,
-      "special": null,
-      "pass": "2027-07-04",
-      "free": "2027-08-03",
-      "pack": null
-    },
-    {
       "id": "spaceopera_side06",
       "genre": "spaceopera",
       "month": 6,
       "special": "launch",
       "pass": "2027-08-04",
       "free": "2027-09-03",
-      "pack": null
-    },
-    {
-      "id": "fantasy_side07",
-      "genre": "fantasy",
-      "month": 7,
-      "special": null,
-      "pass": "2027-09-04",
-      "free": "2027-10-04",
       "pack": null
     },
     {
@@ -469,15 +394,6 @@
       "special": "launch",
       "pass": "2027-11-04",
       "free": "2027-12-04",
-      "pack": null
-    },
-    {
-      "id": "fantasy_side10",
-      "genre": "fantasy",
-      "month": 10,
-      "special": "halloween",
-      "pass": "2027-12-04",
-      "free": "2028-01-03",
       "pack": null
     },
     {
@@ -580,7 +496,7 @@
       "until": "2027-03-04",
       "genres": {
         "crime": "crime_book1",
-        "fantasy": "fantasy_book1",
+        "fantasy": "fantasy_v2_book1",
         "scifi": null,
         "spaceopera": null,
         "romance": null
@@ -594,7 +510,7 @@
       "until": "2027-04-04",
       "genres": {
         "crime": "crime_book2",
-        "fantasy": "fantasy_book2",
+        "fantasy": "fantasy_v2_book2",
         "scifi": null,
         "spaceopera": null,
         "romance": null
@@ -608,12 +524,12 @@
       "until": "2027-05-04",
       "genres": {
         "crime": "crime_book2",
-        "fantasy": "fantasy_book2",
+        "fantasy": "fantasy_v2_book2",
         "scifi": null,
         "spaceopera": null,
         "romance": null
       },
-      "side": "fantasy_side02",
+      "side": null,
       "rose": "rose02"
     },
     {
@@ -622,7 +538,7 @@
       "until": "2027-06-04",
       "genres": {
         "crime": "crime_book3",
-        "fantasy": "fantasy_book3",
+        "fantasy": "fantasy_v2_book3",
         "scifi": "scifi_book1",
         "spaceopera": null,
         "romance": null
@@ -636,7 +552,7 @@
       "until": "2027-07-04",
       "genres": {
         "crime": "crime_book3",
-        "fantasy": "fantasy_book3",
+        "fantasy": "fantasy_v2_book3",
         "scifi": "scifi_book2",
         "spaceopera": null,
         "romance": null
@@ -655,7 +571,7 @@
         "spaceopera": null,
         "romance": null
       },
-      "side": "fantasy_side05",
+      "side": null,
       "rose": "rose05"
     },
     {
@@ -678,12 +594,12 @@
       "until": "2027-10-04",
       "genres": {
         "crime": "crime_book4",
-        "fantasy": "fantasy_book4",
+        "fantasy": "rest",
         "scifi": "scifi_book3",
         "spaceopera": "spaceopera_book2",
         "romance": null
       },
-      "side": "fantasy_side07",
+      "side": null,
       "rose": "rose07"
     },
     {
@@ -692,7 +608,7 @@
       "until": "2027-11-04",
       "genres": {
         "crime": "crime_book5",
-        "fantasy": "fantasy_book4",
+        "fantasy": "rest",
         "scifi": "scifi_book4",
         "spaceopera": "spaceopera_book2",
         "romance": null
@@ -706,7 +622,7 @@
       "until": "2027-12-04",
       "genres": {
         "crime": "crime_book5",
-        "fantasy": "fantasy_book5",
+        "fantasy": "rest",
         "scifi": "scifi_book4",
         "spaceopera": "spaceopera_book3",
         "romance": "romance_book1"
@@ -720,12 +636,12 @@
       "until": "2028-01-04",
       "genres": {
         "crime": "crime_book6",
-        "fantasy": "fantasy_book5",
+        "fantasy": "rest",
         "scifi": "rest",
         "spaceopera": "spaceopera_book3",
         "romance": "romance_book2"
       },
-      "side": "fantasy_side10",
+      "side": null,
       "rose": "rose10"
     },
     {
@@ -734,7 +650,7 @@
       "until": "2028-02-04",
       "genres": {
         "crime": "crime_book6",
-        "fantasy": "fantasy_book6",
+        "fantasy": "rest",
         "scifi": "scifi_book5",
         "spaceopera": "rest",
         "romance": "romance_book2"
@@ -748,7 +664,7 @@
       "until": "2028-03-04",
       "genres": {
         "crime": "rest",
-        "fantasy": "fantasy_book6",
+        "fantasy": "rest",
         "scifi": "scifi_book5",
         "spaceopera": "spaceopera_book4",
         "romance": "romance_book3"
