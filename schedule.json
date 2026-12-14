@@ -1,0 +1,760 @@
+{
+  "v": 1,
+  "updated": "2026-12-13T21:37:36.613Z",
+  "earlyAccessDays": 7,
+  "launch": "2027-02-04",
+  "books": [
+    {
+      "id": "crime_book1",
+      "free": true,
+      "bundled": true,
+      "chapters": {
+        "1": "2027-02-04",
+        "2": "2027-02-04",
+        "3": "2027-02-04",
+        "4": "2027-02-04",
+        "5": "2027-02-04",
+        "6": "2027-02-04",
+        "7": "2027-02-04",
+        "8": "2027-02-04"
+      },
+      "pack": null
+    },
+    {
+      "id": "crime_book2",
+      "free": false,
+      "bundled": false,
+      "chapters": {
+        "1": "2027-03-04",
+        "2": "2027-03-11",
+        "3": "2027-03-18",
+        "4": "2027-03-25",
+        "5": "2027-04-01",
+        "6": "2027-04-08",
+        "7": "2027-04-15",
+        "8": "2027-04-22"
+      },
+      "pack": null
+    },
+    {
+      "id": "crime_book3",
+      "free": false,
+      "bundled": false,
+      "chapters": {
+        "1": "2027-05-04",
+        "2": "2027-05-11",
+        "3": "2027-05-18",
+        "4": "2027-05-25",
+        "5": "2027-06-01",
+        "6": "2027-06-08",
+        "7": "2027-06-15",
+        "8": "2027-06-22"
+      },
+      "pack": null
+    },
+    {
+      "id": "crime_book4",
+      "free": false,
+      "bundled": false,
+      "chapters": {
+        "1": "2027-08-04",
+        "2": "2027-08-11",
+        "3": "2027-08-18",
+        "4": "2027-08-25",
+        "5": "2027-09-01",
+        "6": "2027-09-08",
+        "7": "2027-09-15",
+        "8": "2027-09-22"
+      },
+      "pack": null
+    },
+    {
+      "id": "crime_book5",
+      "free": false,
+      "bundled": false,
+      "chapters": {
+        "1": "2027-10-04",
+        "2": "2027-10-11",
+        "3": "2027-10-18",
+        "4": "2027-10-25",
+        "5": "2027-11-01",
+        "6": "2027-11-08",
+        "7": "2027-11-15",
+        "8": "2027-11-22"
+      },
+      "pack": null
+    },
+    {
+      "id": "crime_book6",
+      "free": false,
+      "bundled": false,
+      "chapters": {
+        "1": "2027-12-04",
+        "2": "2027-12-11",
+        "3": "2027-12-18",
+        "4": "2027-12-25",
+        "5": "2028-01-01",
+        "6": "2028-01-08",
+        "7": "2028-01-15",
+        "8": "2028-01-22"
+      },
+      "pack": null
+    },
+    {
+      "id": "fantasy_book1",
+      "free": true,
+      "bundled": true,
+      "chapters": {
+        "1": "2027-02-04",
+        "2": "2027-02-04",
+        "3": "2027-02-04",
+        "4": "2027-02-04",
+        "5": "2027-02-04",
+        "6": "2027-02-04",
+        "7": "2027-02-04",
+        "8": "2027-02-04"
+      },
+      "pack": null
+    },
+    {
+      "id": "fantasy_book2",
+      "free": false,
+      "bundled": false,
+      "chapters": {
+        "1": "2027-03-04",
+        "2": "2027-03-11",
+        "3": "2027-03-18",
+        "4": "2027-03-25",
+        "5": "2027-04-01",
+        "6": "2027-04-08",
+        "7": "2027-04-15",
+        "8": "2027-04-22"
+      },
+      "pack": null
+    },
+    {
+      "id": "fantasy_book3",
+      "free": false,
+      "bundled": false,
+      "chapters": {
+        "1": "2027-05-04",
+        "2": "2027-05-11",
+        "3": "2027-05-18",
+        "4": "2027-05-25",
+        "5": "2027-06-01",
+        "6": "2027-06-08",
+        "7": "2027-06-15",
+        "8": "2027-06-22"
+      },
+      "pack": null
+    },
+    {
+      "id": "fantasy_book4",
+      "free": false,
+      "bundled": false,
+      "chapters": {
+        "1": "2027-09-04",
+        "2": "2027-09-11",
+        "3": "2027-09-18",
+        "4": "2027-09-25",
+        "5": "2027-10-02",
+        "6": "2027-10-09",
+        "7": "2027-10-16",
+        "8": "2027-10-23"
+      },
+      "pack": null
+    },
+    {
+      "id": "fantasy_book5",
+      "free": false,
+      "bundled": false,
+      "chapters": {
+        "1": "2027-11-04",
+        "2": "2027-11-11",
+        "3": "2027-11-18",
+        "4": "2027-11-25",
+        "5": "2027-12-02",
+        "6": "2027-12-09",
+        "7": "2027-12-16",
+        "8": "2027-12-23"
+      },
+      "pack": null
+    },
+    {
+      "id": "fantasy_book6",
+      "free": false,
+      "bundled": false,
+      "chapters": {
+        "1": "2028-01-04",
+        "2": "2028-01-11",
+        "3": "2028-01-18",
+        "4": "2028-01-25",
+        "5": "2028-02-01",
+        "6": "2028-02-08",
+        "7": "2028-02-15",
+        "8": "2028-02-22"
+      },
+      "pack": null
+    },
+    {
+      "id": "scifi_book1",
+      "free": true,
+      "bundled": false,
+      "chapters": {
+        "1": "2027-05-04",
+        "2": "2027-05-04",
+        "3": "2027-05-04",
+        "4": "2027-05-04",
+        "5": "2027-05-04",
+        "6": "2027-05-04",
+        "7": "2027-05-04",
+        "8": "2027-05-04"
+      },
+      "pack": null
+    },
+    {
+      "id": "scifi_book2",
+      "free": false,
+      "bundled": false,
+      "chapters": {
+        "1": "2027-06-04",
+        "2": "2027-06-11",
+        "3": "2027-06-18",
+        "4": "2027-06-25",
+        "5": "2027-07-02",
+        "6": "2027-07-09",
+        "7": "2027-07-16",
+        "8": "2027-07-23"
+      },
+      "pack": null
+    },
+    {
+      "id": "scifi_book3",
+      "free": false,
+      "bundled": false,
+      "chapters": {
+        "1": "2027-08-04",
+        "2": "2027-08-11",
+        "3": "2027-08-18",
+        "4": "2027-08-25",
+        "5": "2027-09-01",
+        "6": "2027-09-08",
+        "7": "2027-09-15",
+        "8": "2027-09-22"
+      },
+      "pack": null
+    },
+    {
+      "id": "scifi_book4",
+      "free": false,
+      "bundled": false,
+      "chapters": {
+        "1": "2027-10-04",
+        "2": "2027-10-11",
+        "3": "2027-10-18",
+        "4": "2027-10-25",
+        "5": "2027-11-01",
+        "6": "2027-11-08",
+        "7": "2027-11-15",
+        "8": "2027-11-22"
+      },
+      "pack": null
+    },
+    {
+      "id": "scifi_book5",
+      "free": false,
+      "bundled": false,
+      "chapters": {
+        "1": "2028-01-04",
+        "2": "2028-01-11",
+        "3": "2028-01-18",
+        "4": "2028-01-25",
+        "5": "2028-02-01",
+        "6": "2028-02-08",
+        "7": "2028-02-15",
+        "8": "2028-02-22"
+      },
+      "pack": null
+    },
+    {
+      "id": "spaceopera_book1",
+      "free": true,
+      "bundled": false,
+      "chapters": {
+        "1": "2027-08-04",
+        "2": "2027-08-04",
+        "3": "2027-08-04",
+        "4": "2027-08-04",
+        "5": "2027-08-04",
+        "6": "2027-08-04",
+        "7": "2027-08-04",
+        "8": "2027-08-04"
+      },
+      "pack": null
+    },
+    {
+      "id": "spaceopera_book2",
+      "free": false,
+      "bundled": false,
+      "chapters": {
+        "1": "2027-09-04",
+        "2": "2027-09-11",
+        "3": "2027-09-18",
+        "4": "2027-09-25",
+        "5": "2027-10-02",
+        "6": "2027-10-09",
+        "7": "2027-10-16",
+        "8": "2027-10-23"
+      },
+      "pack": null
+    },
+    {
+      "id": "spaceopera_book3",
+      "free": false,
+      "bundled": false,
+      "chapters": {
+        "1": "2027-11-04",
+        "2": "2027-11-11",
+        "3": "2027-11-18",
+        "4": "2027-11-25",
+        "5": "2027-12-02",
+        "6": "2027-12-09",
+        "7": "2027-12-16",
+        "8": "2027-12-23"
+      },
+      "pack": null
+    },
+    {
+      "id": "spaceopera_book4",
+      "free": false,
+      "bundled": false,
+      "chapters": {
+        "1": "2028-02-04",
+        "2": "2028-02-11",
+        "3": "2028-02-18",
+        "4": "2028-02-25",
+        "5": "2028-03-03",
+        "6": "2028-03-10",
+        "7": "2028-03-17",
+        "8": "2028-03-24"
+      },
+      "pack": null
+    },
+    {
+      "id": "romance_book1",
+      "free": true,
+      "bundled": false,
+      "chapters": {
+        "1": "2027-11-04",
+        "2": "2027-11-04",
+        "3": "2027-11-04",
+        "4": "2027-11-04",
+        "5": "2027-11-04",
+        "6": "2027-11-04",
+        "7": "2027-11-04",
+        "8": "2027-11-04"
+      },
+      "pack": null
+    },
+    {
+      "id": "romance_book2",
+      "free": false,
+      "bundled": false,
+      "chapters": {
+        "1": "2027-12-04",
+        "2": "2027-12-11",
+        "3": "2027-12-18",
+        "4": "2027-12-25",
+        "5": "2028-01-01",
+        "6": "2028-01-08",
+        "7": "2028-01-15",
+        "8": "2028-01-22"
+      },
+      "pack": null
+    },
+    {
+      "id": "romance_book3",
+      "free": false,
+      "bundled": false,
+      "chapters": {
+        "1": "2028-02-04",
+        "2": "2028-02-11",
+        "3": "2028-02-18",
+        "4": "2028-02-25",
+        "5": "2028-03-03",
+        "6": "2028-03-10",
+        "7": "2028-03-17",
+        "8": "2028-03-24"
+      },
+      "pack": null
+    }
+  ],
+  "sides": [
+    {
+      "id": "crime_side01",
+      "genre": "crime",
+      "month": 1,
+      "special": null,
+      "pass": "2027-03-04",
+      "free": "2027-04-03",
+      "pack": null
+    },
+    {
+      "id": "fantasy_side02",
+      "genre": "fantasy",
+      "month": 2,
+      "special": null,
+      "pass": "2027-04-04",
+      "free": "2027-05-04",
+      "pack": null
+    },
+    {
+      "id": "scifi_side03",
+      "genre": "scifi",
+      "month": 3,
+      "special": "launch",
+      "pass": "2027-05-04",
+      "free": "2027-06-03",
+      "pack": null
+    },
+    {
+      "id": "crime_side04",
+      "genre": "crime",
+      "month": 4,
+      "special": null,
+      "pass": "2027-06-04",
+      "free": "2027-07-04",
+      "pack": null
+    },
+    {
+      "id": "fantasy_side05",
+      "genre": "fantasy",
+      "month": 5,
+      "special": null,
+      "pass": "2027-07-04",
+      "free": "2027-08-03",
+      "pack": null
+    },
+    {
+      "id": "spaceopera_side06",
+      "genre": "spaceopera",
+      "month": 6,
+      "special": "launch",
+      "pass": "2027-08-04",
+      "free": "2027-09-03",
+      "pack": null
+    },
+    {
+      "id": "fantasy_side07",
+      "genre": "fantasy",
+      "month": 7,
+      "special": null,
+      "pass": "2027-09-04",
+      "free": "2027-10-04",
+      "pack": null
+    },
+    {
+      "id": "scifi_side08",
+      "genre": "scifi",
+      "month": 8,
+      "special": null,
+      "pass": "2027-10-04",
+      "free": "2027-11-03",
+      "pack": null
+    },
+    {
+      "id": "romance_side09",
+      "genre": "romance",
+      "month": 9,
+      "special": "launch",
+      "pass": "2027-11-04",
+      "free": "2027-12-04",
+      "pack": null
+    },
+    {
+      "id": "fantasy_side10",
+      "genre": "fantasy",
+      "month": 10,
+      "special": "halloween",
+      "pass": "2027-12-04",
+      "free": "2028-01-03",
+      "pack": null
+    },
+    {
+      "id": "crime_side11",
+      "genre": "crime",
+      "month": 11,
+      "special": null,
+      "pass": "2028-01-04",
+      "free": "2028-02-03",
+      "pack": null
+    },
+    {
+      "id": "crime_side12",
+      "genre": "crime",
+      "month": 12,
+      "special": "anniversary",
+      "pass": "2028-02-04",
+      "free": "2028-03-05",
+      "pack": null
+    }
+  ],
+  "rose": [
+    {
+      "id": "rose01",
+      "month": 1,
+      "from": "2027-03-04",
+      "until": "2027-04-04"
+    },
+    {
+      "id": "rose02",
+      "month": 2,
+      "from": "2027-04-04",
+      "until": "2027-05-04"
+    },
+    {
+      "id": "rose03",
+      "month": 3,
+      "from": "2027-05-04",
+      "until": "2027-06-04"
+    },
+    {
+      "id": "rose04",
+      "month": 4,
+      "from": "2027-06-04",
+      "until": "2027-07-04"
+    },
+    {
+      "id": "rose05",
+      "month": 5,
+      "from": "2027-07-04",
+      "until": "2027-08-04"
+    },
+    {
+      "id": "rose06",
+      "month": 6,
+      "from": "2027-08-04",
+      "until": "2027-09-04"
+    },
+    {
+      "id": "rose07",
+      "month": 7,
+      "from": "2027-09-04",
+      "until": "2027-10-04"
+    },
+    {
+      "id": "rose08",
+      "month": 8,
+      "from": "2027-10-04",
+      "until": "2027-11-04"
+    },
+    {
+      "id": "rose09",
+      "month": 9,
+      "from": "2027-11-04",
+      "until": "2027-12-04"
+    },
+    {
+      "id": "rose10",
+      "month": 10,
+      "from": "2027-12-04",
+      "until": "2028-01-04"
+    },
+    {
+      "id": "rose11",
+      "month": 11,
+      "from": "2028-01-04",
+      "until": "2028-02-04"
+    },
+    {
+      "id": "rose12",
+      "month": 12,
+      "from": "2028-02-04",
+      "until": "2028-03-04"
+    }
+  ],
+  "months": [
+    {
+      "month": 0,
+      "from": "2027-02-04",
+      "until": "2027-03-04",
+      "genres": {
+        "crime": "crime_book1",
+        "fantasy": "fantasy_book1",
+        "scifi": null,
+        "spaceopera": null,
+        "romance": null
+      },
+      "side": null,
+      "rose": null
+    },
+    {
+      "month": 1,
+      "from": "2027-03-04",
+      "until": "2027-04-04",
+      "genres": {
+        "crime": "crime_book2",
+        "fantasy": "fantasy_book2",
+        "scifi": null,
+        "spaceopera": null,
+        "romance": null
+      },
+      "side": "crime_side01",
+      "rose": "rose01"
+    },
+    {
+      "month": 2,
+      "from": "2027-04-04",
+      "until": "2027-05-04",
+      "genres": {
+        "crime": "crime_book2",
+        "fantasy": "fantasy_book2",
+        "scifi": null,
+        "spaceopera": null,
+        "romance": null
+      },
+      "side": "fantasy_side02",
+      "rose": "rose02"
+    },
+    {
+      "month": 3,
+      "from": "2027-05-04",
+      "until": "2027-06-04",
+      "genres": {
+        "crime": "crime_book3",
+        "fantasy": "fantasy_book3",
+        "scifi": "scifi_book1",
+        "spaceopera": null,
+        "romance": null
+      },
+      "side": "scifi_side03",
+      "rose": "rose03"
+    },
+    {
+      "month": 4,
+      "from": "2027-06-04",
+      "until": "2027-07-04",
+      "genres": {
+        "crime": "crime_book3",
+        "fantasy": "fantasy_book3",
+        "scifi": "scifi_book2",
+        "spaceopera": null,
+        "romance": null
+      },
+      "side": "crime_side04",
+      "rose": "rose04"
+    },
+    {
+      "month": 5,
+      "from": "2027-07-04",
+      "until": "2027-08-04",
+      "genres": {
+        "crime": "rest",
+        "fantasy": "rest",
+        "scifi": "scifi_book2",
+        "spaceopera": null,
+        "romance": null
+      },
+      "side": "fantasy_side05",
+      "rose": "rose05"
+    },
+    {
+      "month": 6,
+      "from": "2027-08-04",
+      "until": "2027-09-04",
+      "genres": {
+        "crime": "crime_book4",
+        "fantasy": "rest",
+        "scifi": "scifi_book3",
+        "spaceopera": "spaceopera_book1",
+        "romance": null
+      },
+      "side": "spaceopera_side06",
+      "rose": "rose06"
+    },
+    {
+      "month": 7,
+      "from": "2027-09-04",
+      "until": "2027-10-04",
+      "genres": {
+        "crime": "crime_book4",
+        "fantasy": "fantasy_book4",
+        "scifi": "scifi_book3",
+        "spaceopera": "spaceopera_book2",
+        "romance": null
+      },
+      "side": "fantasy_side07",
+      "rose": "rose07"
+    },
+    {
+      "month": 8,
+      "from": "2027-10-04",
+      "until": "2027-11-04",
+      "genres": {
+        "crime": "crime_book5",
+        "fantasy": "fantasy_book4",
+        "scifi": "scifi_book4",
+        "spaceopera": "spaceopera_book2",
+        "romance": null
+      },
+      "side": "scifi_side08",
+      "rose": "rose08"
+    },
+    {
+      "month": 9,
+      "from": "2027-11-04",
+      "until": "2027-12-04",
+      "genres": {
+        "crime": "crime_book5",
+        "fantasy": "fantasy_book5",
+        "scifi": "scifi_book4",
+        "spaceopera": "spaceopera_book3",
+        "romance": "romance_book1"
+      },
+      "side": "romance_side09",
+      "rose": "rose09"
+    },
+    {
+      "month": 10,
+      "from": "2027-12-04",
+      "until": "2028-01-04",
+      "genres": {
+        "crime": "crime_book6",
+        "fantasy": "fantasy_book5",
+        "scifi": "rest",
+        "spaceopera": "spaceopera_book3",
+        "romance": "romance_book2"
+      },
+      "side": "fantasy_side10",
+      "rose": "rose10"
+    },
+    {
+      "month": 11,
+      "from": "2028-01-04",
+      "until": "2028-02-04",
+      "genres": {
+        "crime": "crime_book6",
+        "fantasy": "fantasy_book6",
+        "scifi": "scifi_book5",
+        "spaceopera": "rest",
+        "romance": "romance_book2"
+      },
+      "side": "crime_side11",
+      "rose": "rose11"
+    },
+    {
+      "month": 12,
+      "from": "2028-02-04",
+      "until": "2028-03-04",
+      "genres": {
+        "crime": "rest",
+        "fantasy": "fantasy_book6",
+        "scifi": "scifi_book5",
+        "spaceopera": "spaceopera_book4",
+        "romance": "romance_book3"
+      },
+      "side": "crime_side12",
+      "rose": "rose12"
+    }
+  ]
+}
